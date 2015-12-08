@@ -24,9 +24,9 @@ you are what you tell hoochew.
 
 # Operation and Development Env.
 
-Front : Javascript,angular NoSQL(mongo)
-back : Node, Express, Mongo
-operation Env. : Ubuntu 12.04.5 LTS
+- Front : Javascript,angular NoSQL(mongo)
+- back : Node, Express, Mongo
+- operation Env. : Ubuntu 12.04.5 LTS
 
 # Rough data model
 
